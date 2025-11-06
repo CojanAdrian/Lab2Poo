@@ -1,0 +1,3 @@
+![img.png](img.png)
+
+This project implements a simple Ticketing System in Python using Object-Oriented Programming principles. It models real-world entities such as Ticket, Event, Customer, and Payment, showing how they interact in a basic event ticket purchase process. All class attributes are private to ensure proper encapsulation, and methods demonstrate actions like buying, validating, and paying for tickets. The system is designed to be minimal yet realistic, focusing on clear structure and class relationships.
